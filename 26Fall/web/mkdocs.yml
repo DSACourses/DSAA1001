@@ -1,0 +1,49 @@
+site_name: DSAA1001 - Introduction to Data Science and Analytics
+site_description: Fall 2026 Module 1 course information and schedule
+site_author: HKUST-GZ
+use_directory_urls: false
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - content.code.copy
+  font:
+    text: IBM Plex Sans
+    code: IBM Plex Mono
+
+nav:
+  - Home: index.md
+  - Course details: details.md
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+
+plugins:
+  - search
+
+extra_css:
+  - css/custom.css
+
+copyright: Copyright &copy; 2026 HKUST-GZ
